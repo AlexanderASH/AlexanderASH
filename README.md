@@ -1,64 +1,47 @@
-# 👨🏻‍💻 &nbsp;**Hi there. I'm Alexander** <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="20px"/> 
-<img src="https://komarev.com/ghpvc/?username=AlexanderASH" height="20" alt="AlexanderASH"/>
+# Hi, I'm Alexander Sanchez
 
-<h2 align="center">
-    <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"/>
-    🚀 Full Stack Developer 🚀
-    <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="50"/>
-</h2>
+**DevOps & Platform Engineer** | Kubernetes (CKA, CKS) | AWS & Azure | GitOps | DevSecOps | AI Infrastructure
 
-<p align="center">
-    <a href="https://github.com/AlexanderASH" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-    </a>
-    <a href="https://gitlab.com/AlexanderASH" target="_blank">
-        <img src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white"/>
-    </a>
-</p>
+I build platforms that help engineering teams ship faster, safer, and cheaper. For 5 years I've worked in banking and payments on Kubernetes, GitOps, and multi-cloud infrastructure on AWS and Azure. Based in Santa Cruz, Bolivia, working remotely.
 
-<img align="right" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" height="110"/>
+### What I work on
+- **Platform Engineering:** Internal Developer Platforms with Backstage, golden paths, and self-service templates
+- **GitOps:** ArgoCD, Helm, and Kustomize across hybrid on-prem and cloud clusters
+- **Kubernetes & security:** EKS, AKS, kubeadm; RBAC, network policies, CIS benchmarks, SAST/DAST/SCA
+- **Infrastructure as Code:** Terraform, CloudFormation, Bicep
+- **Observability:** Prometheus, Grafana, Loki, Dynatrace, DORA metrics
+- **AI agents:** Amazon Bedrock, Azure AI Foundry, LangChain, LangGraph, MCP, RAG
 
-- 🌱 I’m currently learning about devops
-- 💬 Ask me about web development and flutter
-- 😄 Pronouns: He Him
-- ⚡ Fun fact: I like to play league of legends 😄
+### Selected results
+- Backstage IDP: Azure DevOps project setup from **2 days to 5 minutes**; new service scaffolding from **~3 hours to 5 minutes**
+- GitOps migration of **150+ applications**, cutting rollback time by **~70%**
+- CI/CD optimization: deployment time from **37 to 5–8 minutes**
+- Azure cost reductions of **37–47%** across two banks
+- Operated up to **15 Kubernetes clusters** across on-prem, AKS, and EKS
 
-## 🤝🏻 &nbsp;**Connect with Me**
-<p align="center">
-    <a href="https://www.linkedin.com/in/alexander-sanchez-71ab7b1b3/" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-    </a>
-    <a href="mailto:alexandersczash@gmail.com" target="blank">
-        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-    </a>
-    <a href="mailto:pcua2014@hotmail.com" target="blank">
-        <img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
-    </a>
-</p>
+### Currently learning
+**AI Inference Engineering:** serving open-source LLMs on Kubernetes with vLLM, GPU scheduling, KV cache, quantization, and distributed inference with Ray.
 
-## 🛠 &nbsp;**Tech Stack**
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)&nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)&nbsp;
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)&nbsp;
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)&nbsp;
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)&nbsp;
+### Tech stack
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/Argo%20CD-EF7B4D?logo=argo&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?logo=azuredevops&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
+![Backstage](https://img.shields.io/badge/Backstage-9BF0E1?logo=backstage&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 
-![NodeJs](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)&nbsp;
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)&nbsp;
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)&nbsp;
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)&nbsp;
+### Certifications
+- [CKA: Certified Kubernetes Administrator](https://www.credly.com/badges/05eaccfd-9c99-4eeb-b16c-9893365375ea/linked_in_profile)
+- [CKS: Certified Kubernetes Security Specialist](https://www.credly.com/badges/72ad8a4b-1205-4e82-8b6c-dca3698ae3c5/linked_in_profile)
+- [Microsoft Certified: Azure Administrator Associate](https://learn.microsoft.com/api/credentials/share/en-us/AlexanderSanchezHerbas-0135/34BC449CD5024200)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)&nbsp;
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)&nbsp;
-![Vuejs](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)&nbsp;
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)&nbsp;
-
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
-![MongoDB](https://img.shields.io/badge/-mongodb-61DAFB?logo=mongodb&style=for-the-badge&color=white)&nbsp;
-![Firebase](https://img.shields.io/badge/-firebase-61DAFB?logo=firebase&style=for-the-badge&color=grey)&nbsp;
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)&nbsp;
-![Docker](https://img.shields.io/badge/-Docker-black?style=for-the-badge&logo=docker&link=https://github.com/BRdhanani)
+### Let's connect
+[LinkedIn](https://www.linkedin.com/in/alexandersanchezherbas) · alexandersczash@gmail.com
