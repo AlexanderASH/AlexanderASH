@@ -13,8 +13,8 @@ I build platforms that help engineering teams ship faster, safer, and cheaper. F
 - **AI agents:** Amazon Bedrock, Azure AI Foundry, LangChain, LangGraph, MCP, RAG
 
 ### Selected results
-- Backstage IDP: Azure DevOps project setup from **2 days to 5 minutes**; new service scaffolding from **~3 hours to 5 minutes**
-- GitOps migration of **150+ applications**, cutting rollback time by **~70%**
+- Backstage IDP: Azure DevOps project setup from **1 days to 5 minutes**
+- GitOps migration of **150+ applications**
 - CI/CD optimization: deployment time from **37 to 5–8 minutes**
 - Azure cost reductions of **37–47%** across two banks
 - Operated up to **15 Kubernetes clusters** across on-prem, AKS, and EKS
