@@ -12,13 +12,6 @@ I build platforms that help engineering teams ship faster, safer, and cheaper. F
 - **Observability:** Prometheus, Grafana, Loki, Dynatrace, DORA metrics
 - **AI agents:** Amazon Bedrock, Azure AI Foundry, LangChain, LangGraph, MCP, RAG
 
-### Selected results
-- Backstage IDP: Azure DevOps project setup from **1 days to 5 minutes**
-- GitOps migration of **150+ applications**
-- CI/CD optimization: deployment time from **37 to 5–8 minutes**
-- Azure cost reductions of **37–47%** across two banks
-- Operated up to **15 Kubernetes clusters** across on-prem, AKS, and EKS
-
 ### Currently learning
 **AI Inference Engineering:** serving open-source LLMs on Kubernetes with vLLM, GPU scheduling, KV cache, quantization, and distributed inference with Ray.
 
